@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Group Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="chatContainer">
+  <div id="namePrompt">
+    <h2>Welcome to Group Chat</h2>
+    <input id="username" placeholder="Enter your name" />
+    <button id="joinBtn">Join Chat</button>
+  </div>
+
+  <div id="chatUI">
+    <div id="messages"></div>
+    <div id="typingIndicator"></div>
+    <form id="form">
+      <input id="input" autocomplete="off" placeholder="Type a message..." />
+      <button>Send</button>
+    </form>
+    <div id="emojiPicker">
+      <span>😊</span><span>😂</span><span>😍</span><span>👍</span><span>🙏</span><span>😎</span><span>🎉</span><span>💡</span>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
